@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bloom & Blossom Bouquet Shop</title>
+</head>
+<body>
+
+    <h1>🌷 Bloom & Blossom Bouquet Shop 🌷</h1>
+    <p>Fresh flowers for every special moment</p>
+
+    <hr>
+
+    <h2>About Us</h2>
+    <p>
+        Bloom & Blossom Bouquet Shop offers beautiful and affordable
+        flower bouquets for birthdays, anniversaries, weddings,
+        and other special occasions.
+    </p>
+
+    <hr>
+
+    <h2>Our Bouquets</h2>
+
+    <h3>🌹 Rose Bouquet – ₱500</h3>
+    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93"
+         alt="Rose Bouquet" width="250">
+    <p>Classic red roses perfect for love and romance.</p>
+
+    <h3>🌻 Sunflower Bouquet – ₱450</h3>
+    <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6"
+         alt="Sunflower Bouquet" width="250">
+    <p>Bright and cheerful sunflowers to make someone smile.</p>
+
+    <h3>🌼 Mixed Flower Bouquet – ₱600</h3>
+    <img src="https://images.unsplash.com/photo-1526045478516-99145907023c"
+         alt="Mixed Flower Bouquet" width="250">
+    <p>A colorful mix of fresh flowers for any occasion.</p>
+
+    <h3>💐 Wedding Bouquet – ₱1,200</h3>
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552"
+         alt="Wedding Bouquet" width="250">
+    <p>Elegant bouquet designed for weddings and special events.</p>
+
+    <hr>
+
+    <h2>Order Form</h2>
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" placeholder="Enter your name"><br><br>
+
+        <label>Choose Bouquet:</label><br>
+        <select>
+            <option>Rose Bouquet</option>
+            <option>Sunflower Bouquet</option>
+            <option>Mixed Flower Bouquet</option>
+            <option>Wedding Bouquet</option>
+        </select><br><br>
+
+        <label>Delivery Date:</label><br>
+        <input type="date"><br><br>
+
+        <input type="submit" value="Place Order">
+    </form>
+
+    <hr>
+
+    <h2>Contact Us</h2>
+    <p>
+        📍 Address: Flower Street, Bloom City <br>
+        📞 Phone: 0912-345-6789 <br>
+        📧 Email: bloomandblossom@gmail.com
+    </p>
+
+    <hr>
+
+    <p>© 2026 Bloom & Blossom Bouquet Shop</p>
+
+</body>
+</html>
